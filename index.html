@@ -66,7 +66,7 @@ h2{font-size:clamp(36px,5.4vw,54px)}
 <nav class="nav" aria-label="الرئيسية">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="موسم"><span id="logo1"></span><b>موسم</b></a>
-    <div class="links"><a href="#how">كيفاش كتخدم</a><a href="#types">الأنواع</a><a href="#seasons">المواسم</a><a href="#faq">أسئلة</a></div>
+    <div class="links"><a href="#how">كيفاش كتخدم</a><a href="#types">الأنواع</a><a href="#seasons">المواسم</a><a href="#trust">الأمان</a><a href="#faq">أسئلة</a></div>
     <a class="btn" href="#get" style="min-height:44px;padding:0 18px;font-size:15px;box-shadow:0 4px 0 #b57f00">حمّل التطبيق</a>
   </div>
 </nav>
@@ -107,7 +107,7 @@ h2{font-size:clamp(36px,5.4vw,54px)}
       <span class="badge"><span id="logo2" style="width:20px;height:20px;display:inline-block"></span>الموسم 01</span>
       <h1>موسم الهضرة</h1>
       <p class="sub">الجلسة كتسولك… ونقولو ليك شنو نوعك</p>
-      <p class="lead">خالتي زهرة، عمي حميد، سلمى ورضا غادي يسولوك 8 أسئلة فالكروب. كل جواب كيتردّ عليه، وفاللخر كيطيح عليك الختم ديالك.</p>
+      <p class="lead">خالتي زهرة، عمي حميد، سلمى ورضا غادي يسولوك 8 أسئلة فالكروب. كل جواب كيتردّ عليه، وما لقيتيش جوابك؟ كتبو بيدك ✍️ وفاللخر كنقولو ليك شنو نوعك فالهضرة.</p>
       <div class="ctas" id="get">
         <span class="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>قريبا على Android</span>
         <a class="btn ghost" href="https://instagram.com/moussem.apps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>تبعنا باش تعرف وقتاش</a>
@@ -170,9 +170,9 @@ h2{font-size:clamp(36px,5.4vw,54px)}
     <div class="steps">
       <article class="step"><span class="n">01</span><h3>الكروب كيعيط عليك</h3><p>كتحل التطبيق، والإشعارات ديال الجلسة كتطيح عليك وحدة بوحدة.</p>
         <div class="mini"><div class="chip">خالتي زهرة: زدناك فالجلسة 🌙</div><div class="chip">سلمى: واش نتا معانا؟ 👀</div></div></article>
-      <article class="step"><span class="n">02</span><h3>كتجاوب فالدردشة</h3><p>8 أسئلة على مواقف كنعيشوها كل نهار، وكل جواب كاين اللي يتردّ عليه.</p>
-        <div class="mini"><div class="chip">صيفطت ليك vocal ديال 4 دقايق 😅 شنو غادي دير؟</div><div class="chip me">كنسمعو بـ x2 وكنجاوب قبل ما يسالي</div><div class="chip">رضا: x2؟ ياك ما سمعتي حتى نص الهضرة 😂</div></div></article>
-      <article class="step"><span class="n">03</span><h3>الختم ديالك</h3><p>كتطيح النتيجة، وكتشاركها فالستوري، وكتقارن مع صحابك بالكود.</p>
+      <article class="step"><span class="n">02</span><h3>كتجاوب فالدردشة</h3><p>8 أسئلة على مواقف كنعيشوها كل نهار، وكل جواب كاين اللي يتردّ عليه. ويلا ما لقيتيش جوابك فالاختيارات، كتبو بيدك.</p>
+        <div class="mini"><div class="chip">صيفطت ليك vocal ديال 4 دقايق 😅 شنو غادي دير؟</div><div class="chip me">كنسمعو بـ x2 وكنجاوب بـ «واخا»</div><div class="chip">رضا: 4 دقايق ديال الهضرة… والجواب: «واخا» 🥲</div></div></article>
+      <article class="step"><span class="n">03</span><h3>النتيجة ديالك</h3><p>كتعرف شنو نوعك من بين 12 نوع، وكتشاركها فالستوري، وكتقارن مع صحابك بالكود.</p>
         <div class="mini"><div class="stampm"><span>الموسم</span><b>01</b></div></div></article>
     </div>
   </div>
@@ -263,6 +263,31 @@ h2{font-size:clamp(36px,5.4vw,54px)}
 </section>
 
 <style>
+#trust{background:linear-gradient(180deg,#211a55 0%,var(--bg) 100%)}
+.tcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+@media(max-width:820px){.tcards{grid-template-columns:minmax(0,1fr)}}
+.tc{background:var(--bg2);border-radius:26px;padding:24px}
+.tc .ic{font-size:34px;line-height:1}
+.tc h3{font-size:28px;margin:12px 0 6px;color:var(--saf)}
+.tc p{margin:0;color:var(--mut)}
+.proof{margin-top:22px;display:flex;gap:12px;align-items:flex-start;background:rgba(255,180,0,.1);border-radius:18px;padding:16px 18px;max-width:820px}
+.proof b{color:var(--saf)}
+</style>
+<section class="band" id="trust">
+  <div class="wrap">
+    <p class="kick">الأمان</p>
+    <h2>شنو كنربحو؟ وفين كيمشيو الأجوبة ديالك؟</h2>
+    <p class="lead">سؤال فبلاصتو. هاد الأجوبة بالوضوح:</p>
+    <div class="tcards">
+      <article class="tc"><div class="ic" aria-hidden="true">🔒</div><h3>بلا أنترنت</h3><p>التطبيق ما عندوش أصلا الإذن باش يدخل للأنترنت، يعني ما يقدر يصيفط حتى حاجة. الأجوبة والنتيجة كيبقاو غير فتيليفونك، وحتى حنا ما كنشوفوهمش.</p></article>
+      <article class="tc"><div class="ic" aria-hidden="true">👤</div><h3>بلا حساب</h3><p>ما كنطلبو منك لا سمية، لا إيميل، لا نمرة. كتحل التطبيق وكتلعب. وتقدر تمسح النتيجة ديالك من داخل التطبيق فأي وقت.</p></article>
+      <article class="tc"><div class="ic" aria-hidden="true">💛</div><h3>علاش مجاني؟</h3><p>دابا ما كنربحو والو من التطبيق: لا إشهار، لا اشتراك، لا بيع ديال المعلومات (ما عندناش أصلا). باغيين تعرفو «موسم». يلا زدنا شي حاجة بالفلوس من بعد، غادي تكون اختيارية وكتبان واضحة.</p></article>
+    </div>
+    <p class="proof"><span aria-hidden="true">✅</span><span><b>تأكد بنفسك:</b> فـ Google Play، دخل لصفحة التطبيق وشوف الأذونات ديالو. الإذن الوحيد هو الاهتزاز.</span></p>
+  </div>
+</section>
+
+<style>
 .faq{max-width:820px;margin-top:30px;display:flex;flex-direction:column;gap:10px}
 details{background:var(--bg2);border-radius:20px;padding:0 20px}
 summary{cursor:pointer;list-style:none;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;font-size:18px}
@@ -280,6 +305,8 @@ details p{margin:0 0 18px;color:var(--mut)}
       <details><summary>واش خاصني الأنترنت؟</summary><p>لا. التطبيق كيخدم بلا أنترنت، والنتيجة ديالك كتبقى فالهاتف ديالك.</p></details>
       <details><summary>واش كتجمعو المعلومات ديالي؟</summary><p>لا. ما كاين لا حساب، لا إيميل، لا تتبع. <a href="https://docs.google.com/document/d/1_9Q7uKzxMM4W8fD7O3N0mrFeatc0q_krI_pcNrmDi1I/view">سياسة الخصوصية</a>.</p></details>
       <details><summary>واش كاين فالـ iPhone؟</summary><p>دابا غير Android. تبعنا فإنستغرام باش تعرف إلا جا للـ iPhone.</p></details>
+      <details><summary>واش النتيجة علمية؟</summary><p>لا 😄 هادي لعبة ديال الضحك والهضرة، ماشي اختبار نفسي. خودها بالضحكة.</p></details>
+      <details><summary>ما لقيتش الجواب ديالي فالاختيارات؟</summary><p>كاين زر «✍️ عندي جواب آخر» فكل سؤال: كتكتب جوابك بيدك، والكروب كيتردّ عليه. والجواب كيبقى غير فتيليفونك.</p></details>
       <details><summary>شنو هو النوع السري؟</summary><p>نوع ثالث عشر مخبي فهاد الموسم. كاين كلمة سرية كتحلو، والتلميحات كتجي فـ @moussem.apps 🤫</p></details>
     </div>
   </div>
@@ -301,7 +328,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
 
 <script>
 {
-const D={"types": [{"k": "tea", "name": "الشاي بالنعناع", "color": "#7FD1A0", "desc": "كتهضر بالمعنى، وكتسمع قبل ما تجاوب. الناس كيرتاحو ملي كيجلسو حداك، وما كيعرفوش علاش.", "power": "كتسمع حتى للحاجة اللي ما تقالتش.", "match": "taxi", "h": 2, "s": 0, "t": 0}, {"k": "tajine", "name": "الطاجين", "color": "#E58A4E", "desc": "ما كتزربش. الكلمة عندك كتطيب على خاطرها، وملي كتوصل… كتوصل بنينة.", "power": "الصبر. كتعرف إمتى تحيد الغطا.", "match": "remote", "h": 1, "s": 0, "t": 1}, {"k": "harira", "name": "الحريرة", "color": "#E0623F", "desc": "فيك من كلشي شوية: الضحك والجد والهضرة والسكات. فين ما كانت جلسة، نتا اللي كتجمعها.", "power": "كتخلي البراني يحس براسو فدارو.", "match": "jellaba", "h": 2, "s": 1, "t": 2}, {"k": "darbouka", "name": "الدربوكة", "color": "#FFB400", "desc": "فين ما دخلتي، الجلسة كتحيا. نتا الإيقاع، والناس كيتبعوك بلا ما يحسو.", "power": "كتقلب نهار عادي لعرس.", "match": "hammam", "h": 1, "s": 2, "t": 2}, {"k": "taxi", "name": "الطاكسي الصغير", "color": "#FF4F5A", "desc": "ديما زربان. كتوصل للفكرة قبل ما يكملو الناس الجملة، وكتقاطع… ولكن بالمحبة.", "power": "حتى موضوع ما كيطول معاك أكثر من 10 دقايق.", "match": "tea", "h": 0, "s": 2, "t": 2}, {"k": "hammam", "name": "الحمّام", "color": "#9FC9E8", "desc": "الناس كيقولو ليك الأسرار بلا ما يحسو. كتعرف كلشي… وما كتقول والو.", "power": "الكلام اللي كيدخل عندك، ما كيخرجش.", "match": "darbouka", "h": 2, "s": 1, "t": 0}, {"k": "radio", "name": "الراديو ديال جدّة", "color": "#C9A0FF", "desc": "ديما شاعل. عندك خبر على كلشي، وحكاية لكل مناسبة، والناس كيتسناو الحلقة الجاية.", "power": "كتحكي حكاية ديال 3 دقايق فـ 20 دقيقة، والناس فرحانين.", "match": "fanar", "h": 1, "s": 1, "t": 2}, {"k": "jellaba", "name": "الجلابة البيضا", "color": "#FFF4DC", "desc": "كلام قليل، وحضور كبير. ملي كتهضر، الناس كيسكتو باش يسمعو.", "power": "كلمة وحدة منك كتسوا خطبة.", "match": "harira", "h": 0, "s": 0, "t": 0}, {"k": "msemmen", "name": "المسمّن", "color": "#F2C57C", "desc": "كلامك فيه طبقات. اليوم كيفهموه هكا، وغدا كيلقاو فيه معنى آخر.", "power": "كتقول الصعيب بطريقة ساهلة.", "match": "zellij", "h": 2, "s": 0, "t": 1}, {"k": "fanar", "name": "الفنار", "color": "#FFE27A", "desc": "ما كتبانش بزاف فالأيام العادية، ولكن فوقت الضيق نتا الضو اللي كيقلبو عليه.", "power": "النصيحة ديالك كتجي فوقتها بالضبط.", "match": "radio", "h": 0, "s": 1, "t": 1}, {"k": "zellij", "name": "الزليج", "color": "#3FB6A8", "desc": "كل كلمة عندك فبلاصتها. كلامك مزوّق ومحسوب، وحتى الميساج ديالك فيه الفواصل.", "power": "معاك، ما كاينش سوء تفاهم.", "match": "msemmen", "h": 0, "s": 0, "t": 1}, {"k": "remote", "name": "التيليكوموند", "color": "#8FA0FF", "desc": "كتبدل الموضوع كل دقيقة، والجلسة معاك ما كتملش. بديتو على الماتش وسالينا على الفضاء.", "power": "عمرك ما كتحصل فموضوع ما عجبكش.", "match": "tajine", "h": 1, "s": 2, "t": 2}], "q0": {"who": "z", "ask": "نهار العيد، فالجلسة ديال العائلة… فين كنلقاوك ديما؟", "opts": ["وسط الجلسة، كنعاود الحكايات اللي كتضحك", "فالكوزينة، كنعاون وكنسمع كلشي", "حدا جدّي، كنسولو على زمان", "كنبدل الموضوع حتى يتلف الجميع"], "react": [["😂", "z", "إيه! نتا اللي كتعاود قصة الحولي ديال العام اللي فات، وكلشي كيموت بالضحك"], ["🫶", "z", "الله يرضي عليك… ونتا اللي كتعرف كل أخبار الدار من الكوزينة 😏"], ["🤍", "h", "جدك كيقول ليا ديما: هادا الوحيد اللي كيسمعني"], ["🙃", "s", "بديناها على الماكلة وسالينا على الانتخابات… بسبابك"]]}, "cast": {"z": {"n": "خالتي زهرة", "c": "#E58A4E", "i": "ز"}, "h": {"n": "عمي حميد", "c": "#3FB6A8", "i": "ح"}, "s": {"n": "سلمى", "c": "#FF4F5A", "i": "س"}, "r": {"n": "رضا", "c": "#8FA0FF", "i": "ر"}}};
+const D={"types": [{"k": "tea", "name": "الشاي بالنعناع", "color": "#7FD1A0", "desc": "كتهضر بالمعنى، وكتسمع قبل ما تجاوب. الناس كيرتاحو ملي كيجلسو حداك، وما كيعرفوش علاش.", "power": "كتسمع حتى للحاجة اللي ما تقالتش.", "match": "taxi", "h": 2, "s": 0, "t": 0}, {"k": "tajine", "name": "الطاجين", "color": "#E58A4E", "desc": "ما كتزربش. الكلمة عندك كتطيب على خاطرها، وملي كتوصل… كتوصل بنينة.", "power": "الصبر. كتعرف إمتى تحيد الغطا.", "match": "remote", "h": 1, "s": 0, "t": 1}, {"k": "harira", "name": "الحريرة", "color": "#E0623F", "desc": "فيك من كلشي شوية: الضحك والجد والهضرة والسكات. فين ما كانت جلسة، نتا اللي كتجمعها.", "power": "كتخلي البراني يحس براسو فدارو.", "match": "jellaba", "h": 2, "s": 1, "t": 2}, {"k": "darbouka", "name": "الدربوكة", "color": "#FFB400", "desc": "فين ما دخلتي، الجلسة كتحيا. نتا الإيقاع، والناس كيتبعوك بلا ما يحسو.", "power": "كتقلب نهار عادي لعرس.", "match": "hammam", "h": 1, "s": 2, "t": 2}, {"k": "taxi", "name": "الطاكسي الصغير", "color": "#FF4F5A", "desc": "ديما زربان. كتوصل للفكرة قبل ما يكملو الناس الجملة، وكتقاطع… ولكن بالمحبة.", "power": "حتى موضوع ما كيطول معاك أكثر من 10 دقايق.", "match": "tea", "h": 0, "s": 2, "t": 2}, {"k": "hammam", "name": "الحمّام", "color": "#9FC9E8", "desc": "الناس كيقولو ليك الأسرار بلا ما يحسو. كتعرف كلشي… وما كتقول والو.", "power": "الكلام اللي كيدخل عندك، ما كيخرجش.", "match": "darbouka", "h": 2, "s": 1, "t": 0}, {"k": "radio", "name": "الراديو ديال جدّة", "color": "#C9A0FF", "desc": "ديما شاعل. عندك خبر على كلشي، وحكاية لكل مناسبة، والناس كيتسناو الحلقة الجاية.", "power": "كتحكي حكاية ديال 3 دقايق فـ 20 دقيقة، والناس فرحانين.", "match": "fanar", "h": 1, "s": 1, "t": 2}, {"k": "jellaba", "name": "الجلابة البيضا", "color": "#FFF4DC", "desc": "كلام قليل، وحضور كبير. ملي كتهضر، الناس كيسكتو باش يسمعو.", "power": "كلمة وحدة منك كتسوا خطبة.", "match": "harira", "h": 0, "s": 0, "t": 0}, {"k": "msemmen", "name": "المسمّن", "color": "#F2C57C", "desc": "كلامك فيه طبقات. اليوم كيفهموه هكا، وغدا كيلقاو فيه معنى آخر.", "power": "كتقول الصعيب بطريقة ساهلة.", "match": "zellij", "h": 2, "s": 0, "t": 1}, {"k": "fanar", "name": "الفنار", "color": "#FFE27A", "desc": "ما كتبانش بزاف فالأيام العادية، ولكن فوقت الضيق نتا الضو اللي كيقلبو عليه.", "power": "النصيحة ديالك كتجي فوقتها بالضبط.", "match": "radio", "h": 0, "s": 1, "t": 1}, {"k": "zellij", "name": "الزليج", "color": "#3FB6A8", "desc": "كل كلمة عندك فبلاصتها. كلامك مزوّق ومحسوب، وحتى الميساج ديالك فيه الفواصل.", "power": "معاك، ما كاينش سوء تفاهم.", "match": "msemmen", "h": 0, "s": 0, "t": 1}, {"k": "remote", "name": "التيليكوموند", "color": "#8FA0FF", "desc": "كتبدل الموضوع كل دقيقة، والجلسة معاك ما كتملش. بديتو على الماتش وسالينا على الفضاء.", "power": "عمرك ما كتحصل فموضوع ما عجبكش.", "match": "tajine", "h": 1, "s": 2, "t": 2}], "q0": {"who": "z", "ask": "نهار العيد، فالجلسة ديال العائلة… فين كنلقاوك ديما؟", "opts": ["وسط الجلسة، كنحكي وكنضحّك الناس", "حدا خالتي، كنسمع ليها همومها", "كنسلّم على الجميع، وكنجلس فركني", "حدا جدّي، كنسولو على زمان"], "react": [["😂", "z", "إيه! نتا اللي كتعاود قصة الحولي ديال العام اللي فات، وكلشي كيموت بالضحك"], ["🫶", "z", "الله يرضي عليك… نتا الوحيد اللي كيسمعني بلا ما يشوف فالتيليفون"], ["🙂", "s", "وحتى من الركن، كلشي كيحس بيك 😄"], ["🤍", "h", "جدك كيقول ليا ديما: هادا الوحيد اللي كيسولني على زمان"]]}, "cast": {"z": {"n": "خالتي زهرة", "c": "#E58A4E", "i": "ز"}, "h": {"n": "عمي حميد", "c": "#3FB6A8", "i": "ح"}, "s": {"n": "سلمى", "c": "#FF4F5A", "i": "س"}, "r": {"n": "رضا", "c": "#8FA0FF", "i": "ر"}}};
 const $=s=>document.querySelector(s);
 const REDUCE=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function logo(){let t='';for(let i=0;i<30;i++)t+=`<line x1="100" y1="6" x2="100" y2="17" stroke="#FFB400" stroke-width="5" stroke-linecap="round" transform="rotate(${i*12} 100 100)"/>`;
@@ -321,12 +348,17 @@ async function typing(k,ms){const t=add(av(k)+'<div class="bb"><div class="dots"
 async function msg(k,text){await typing(k,700+text.length*10);const m=add(av(k)+'<div class="bb"><span class="w"></span><span class="t"></span></div>');m.querySelector('.w').textContent=C[k].n;m.querySelector('.w').style.color=C[k].c;m.querySelector('.t').textContent=text}
 async function demo(){$('#ms').innerHTML='';$('#rp').innerHTML='';
   await wait(600);await msg('z','زدناك فالجلسة 🌙');await msg(D.q0.who,D.q0.ask);
-  $('#rp').innerHTML=D.q0.opts.map((o,i)=>`<button data-i="${i}"></button>`).join('');$('#rp').querySelectorAll('button').forEach((b,i)=>b.textContent=D.q0.opts[i])}
-$('#rp').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;$('#rp').innerHTML='';
-  const m=add('<div class="bb"></div>',true);m.querySelector('.bb').textContent=D.q0.opts[i];
-  const[emo,k,line]=D.q0.react[i];await wait(500);const rx=document.createElement('span');rx.className='rx';rx.textContent=emo;m.querySelector('.bb').appendChild(rx);
+  $('#rp').innerHTML=D.q0.opts.map((o,i)=>`<button data-i="${i}"></button>`).join('')+'<button data-i="o" style="border-style:dashed;border-color:rgba(255,244,220,.4)">✍️ عندي جواب آخر</button>';$('#rp').querySelectorAll('button[data-i]:not([data-i="o"])').forEach((b,i)=>b.textContent=D.q0.opts[i])}
+async function after(m,emo,k,line){await wait(500);const rx=document.createElement('span');rx.className='rx';rx.textContent=emo;m.querySelector('.bb').appendChild(rx);
   await wait(300);await msg(k,line);await wait(500);await msg('r','باقي 7 أسئلة… فالتطبيق 😏');
-  $('#rp').innerHTML='<button id="again">عاود السؤال</button>';$('#again').onclick=demo});
+  $('#rp').innerHTML='<button id="again">عاود السؤال</button>';$('#again').onclick=demo}
+$('#rp').addEventListener('click',async e=>{const b=e.target.closest('button[data-i]');if(!b)return;
+  if(b.dataset.i==='o'){$('#rp').innerHTML='<div style="display:flex;gap:6px"><input id="oIn" maxlength="60" placeholder="كتب الجواب ديالك…" style="flex:1;min-width:0;min-height:40px;border-radius:12px;border:0;padding:0 10px;background:var(--cream);color:var(--bg);font:700 13px Cairo,sans-serif"><button id="oGo" style="flex:none;min-height:40px;padding:0 12px;border-radius:12px;border:0;background:var(--saf);color:var(--bg);font:700 13px Cairo,sans-serif">صيفط</button></div>';
+    const go=async()=>{const t=$('#oIn').value.trim();if(!t){$('#oIn').focus();return}$('#rp').innerHTML='';const m=add('<div class="bb"></div>',true);m.querySelector('.bb').textContent=t;after(m,'😂','z','هادي ما كانتش فالحسبان! 😄')};
+    $('#oGo').onclick=go;$('#oIn').onkeydown=e=>{if(e.key==='Enter')go()};$('#oIn').focus();return}
+  const i=+b.dataset.i;$('#rp').innerHTML='';
+  const m=add('<div class="bb"></div>',true);m.querySelector('.bb').textContent=D.q0.opts[i];
+  const[emo,k,line]=D.q0.react[i];after(m,emo,k,line)});
 const io0=new IntersectionObserver(es=>{if(es[0].isIntersecting){io0.disconnect();demo()}},{threshold:.3});io0.observe($('.phone'));
 /* types */
 $('#tgrid').innerHTML=D.types.map((t,i)=>`<button class="tcard" aria-expanded="false" data-i="${i}" style="--c:${t.color}"><span class="dot"></span><h3></h3><p class="d"></p><p class="pw"></p><span class="hint">دق باش تعرف عليه</span></button>`).join('')+
@@ -341,7 +373,7 @@ function verdict(a,b){const A=T[a],B=T[b];
   let s=100-9*Math.abs(A.h-B.h)-6*Math.abs(A.s-B.s);
   if(A.t===2&&B.t===2)return[Math.max(41,s-16),'شكون غيسكت؟','جوج كيهضرو فنفس الوقت. الجلسة عامرة… والسماع قليل.'];
   if(A.t===0&&B.t===0)return[Math.max(41,s-12),'جلسة هادية… بزاف','كل واحد كيتسنى الآخر يبدا. خاص شي حد يكسر الصمت.'];
-  if(Math.abs(A.s-B.s)===2){const f=A.s>B.s?A:B,l=A.s>B.s?B:A;return[Math.max(41,s),'واحد زربان، وواحد مهني',`${f.name} وصل، و${l.name} باقي كيقلب على الساروت.`]}
+  if(Math.abs(A.s-B.s)===2){const f=A.s>B.s?A:B,l=A.s>B.s?B:A;return[Math.max(41,s),'واحد زربان، وواحد متهنّي',`${f.name} وصل، و${l.name} باقي كيقلب على الساروت.`]}
   if(s>=80)return[s,'كتفاهمو مزيان','كاين التوازن: واحد كيهضر وواحد كيسمع، والضحك فالوسط.'];
   return[Math.max(41,s),'خاصكم شوية ديال الصبر','ماشي نفس الإيقاع، ولكن الهضرة معاكم عمرها ما كتكون عادية.']}
 const selA=$('#selA'),selB=$('#selB');
